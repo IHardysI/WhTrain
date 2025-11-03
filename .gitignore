@@ -1,0 +1,15 @@
+node_modules/
+.pnpm-store/
+*.log
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/
+*.tsbuildinfo
+dist/
+build/
+.next/
+out/
+.cache/
+
